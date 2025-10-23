@@ -1,0 +1,20 @@
+data:
+  raw_path: "data/raw/financial_data.csv"
+  target_col: "risk_label"
+  test_size: 0.2
+
+models:
+  lr_path: "models/lr_model.pkl"
+  svm_path: "models/svm_model.pkl"
+  ann_path: "models/ann_model.h5"
+  finrisknet_path: "models/finrisknet.pkl"
+
+# data:
+#   raw_path: "data/raw/financial_data.csv"
+#   target_col: "risk_label"
+#   test_size: 0.2
+
+# models:
+#   lr_path: "models/lr_model.pkl"
+#   svm_path: "models/svm_model.pkl"
+#   ann_path: "models/ann_model.h5"
